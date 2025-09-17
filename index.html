@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Voice, Your Platform, Your Impact - Info Session</title>
+  <meta name="description" content="Club Stride Youth Health Advocacy Info Session - Turn your social media skills into real change" />
+
+  <style>
+    :root {
+      --primary-color: #1e3a8a;
+      --secondary-color: #40c057;
+      --accent-color: #fbbf24;
+      --dark-color: #343a40;
+      --light-color: #f8f9fa;
+      --text-color: #212529;
+      --club-stride-blue: #1e3a8a;
+      --club-stride-gold: #fbbf24;
+      --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--text-color);
+      background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+      min-height: 100vh;
+    }
+    
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    header {
+      background: linear-gradient(135deg, var(--club-stride-blue), #3b82f6);
+      color: #fff;
+      padding: 2.5rem;
+      text-align: center;
+      border-radius: 15px;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '🌟📱💪';
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 2rem;
+      opacity: 0.3;
+    }
+    
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    header h2 {
+      font-size: 1.4rem;
+      font-weight: 400;
+      margin-bottom: 1rem;
+      opacity: 0.9;
+    }
+    
+    header p {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      opacity: 0.9;
+    }
+    
+    .date-box {
+      display: inline-block;
+      background-color: rgba(251, 191, 36, 0.2);
+      padding: 0.5rem 1rem;
+      border-radius: 30px;
+      font-weight: 500;
+      margin-top: 0.5rem;
+      border: 2px solid var(--club-stride-gold);
+    }
+    
+    .intro-section {
+      background-color: #fff;
+      border-radius: 15px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .intro-message {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 1.5rem auto;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .program-highlights {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin: 2rem 0;
+    }
+    
+    .highlight-card {
+      flex: 1;
+      min-width: 200px;
+      max-width: 280px;
+      background: linear-gradient(135deg, #e0f2fe, #dbeafe);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      border: 2px solid var(--primary-color);
+    }
+    
+    .highlight-card h3 {
+      color: var(--dark-color);
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+    
+    .highlight-card .icon {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .highlight-card p {
+      font-size: 0.9rem;
+      color: #495057;
+    }
+
+    .section-title {
+      color: var(--club-stride-blue);
+      font-size: 1.8rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      position: relative;
+      padding-bottom: 0.5rem;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 3px;
+      background: linear-gradient(45deg, var(--club-stride-blue), var(--club-stride-gold));
+    }
+
+    .activities-section {
+      background-color: #fff;
+      border-radius: 15px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .activity-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .activity-card {
+      background: linear-gradient(135deg, var(--light-color), #ffffff);
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+      cursor: pointer;
+      position: relative;
+      border-left: 4px solid var(--club-stride-blue);
+    }
+
+    .activity-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .activity-card h4 {
+      color: var(--club-stride-blue);
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .activity-card h4 .time {
+      font-size: 0.8rem;
+      padding: 0.3rem 0.6rem;
+      border-radius: 20px;
+      background: linear-gradient(45deg, var(--club-stride-gold), #FFA500);
+      color: #fff;
+      font-weight: normal;
+    }
+
+    .activity-card ul {
+      padding-left: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    .activity-card li {
+      margin-bottom: 0.5rem;
+      color: #495057;
+      font-size: 0.95rem;
+    }
+
+    .expand-icon {
+      position: absolute;
+      bottom: 15px;
+      right: 15px;
+      background: linear-gradient(45deg, var(--club-stride-blue), var(--club-stride-gold));
+      color: #fff;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      transition: transform 0.3s ease;
+    }
+
+    .detailed-content {
+      display: none;
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-top: 1rem;
+      border-top: 3px solid var(--club-stride-blue);
+    }
+
+    .detailed-content.active {
+      display: block;
+      animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .definition-box {
+      background-color: #e0f2fe;
+      border-left: 4px solid #0ea5e9;
+      padding: 1rem;
+      border-radius: 5px;
+      margin-bottom: 1.5rem;
+    }
+    
+    .discussion-box {
+      background-color: #fef3c7;
+      border-left: 4px solid var(--club-stride-gold);
+      padding: 1rem;
+      border-radius: 5px;
+      margin-bottom: 1.5rem;
+    }
+    
+    .activity-box {
+      background-color: #ede9fe;
+      border-left: 4px solid var(--club-stride-blue);
+      padding: 1rem;
+      border-radius: 5px;
+      margin-bottom: 1.5rem;
+    }
+    
+    .feedback-box {
+      background-color: #dcfce7;
+      border-left: 4px solid #22c55e;
+      padding: 1rem;
+      border-radius: 5px;
+      margin-bottom: 1.5rem;
+    }
+
+    .stats-container {
+      display: flex;
+      justify-content: space-around;
+      margin: 1.5rem 0;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .stat-item {
+      text-align: center;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.2));
+      padding: 1rem;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      flex: 1;
+      min-width: 120px;
+      border: 1px solid rgba(251, 191, 36, 0.3);
+    }
+
+    .stat-number {
+      font-size: 2rem;
+      color: var(--club-stride-gold);
+      font-weight: bold;
+      display: block;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(135deg, var(--dark-color), #495057);
+      color: #fff;
+      border-radius: 15px;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .program-highlights {
+        flex-direction: column;
+        align-items: center;
+      }
+      .highlight-card {
+        width: 100%;
+        max-width: 400px;
+      }
+      .activity-grid {
+        grid-template-columns: 1fr;
+      }
+      header h1 {
+        font-size: 2rem;
+      }
+      .stats-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Your Voice, Your Platform, Your Impact</h1>
+      <h2>Get PAID to Create Content That Matters</h2>
+      <p>Turn your social media skills into real change while building leadership and professional skills</p>
+      <div class="date-box">60-75 Minute Info Session</div>
+    </header>
+    
+    <section class="intro-section">
+      <div class="intro-message">
+        <p>
+          🎉 <strong>Welcome to Club Stride's Youth Health Advocacy Program!</strong> 🎉
+        </p>
+        <p>
+          You're about to join a powerful movement where <strong>your voice matters</strong>, 
+          <strong>your creativity drives change</strong>, and <strong>your community benefits</strong> from the content you create. 
+          This interactive orientation will guide you through everything you need to know about becoming a Youth Health Advocate and Core Intern.
+        </p>
+      </div>
+      
+      <h3 class="section-title">What You'll Gain From This Program</h3>
+      <div class="program-highlights">
+        <div class="highlight-card">
+          <div class="icon">💰</div>
+          <h3>Get Paid</h3>
+          <p>Earn $17/hour (Core) or $20/hour (Lead) while creating content!</p>
+        </div>
+        
+        <div class="highlight-card">
+          <div class="icon">🎯</div>
+          <h3>Build Skills</h3>
+          <p>Develop digital marketing, public speaking, and leadership abilities for your future!</p>
+        </div>
+        
+        <div class="highlight-card">
+          <div class="icon">💪</div>
+          <h3>Make Impact</h3>
+          <p>Create real change in your school and community through health advocacy!</p>
+        </div>
+      </div>
+      
+      <h3 class="section-title">Program Team Structure</h3>
+      <div class="program-highlights">
+        <div class="highlight-card">
+          <div class="icon">🎓</div>
+          <h3>Lead Interns</h3>
+          <p><strong>College Students (1st-3rd year)</strong><br/>
+          Team coordinators who mentor Core Interns, manage content calendars, and ensure campaign quality. 100 hours commitment, $20/hour stipend.</p>
+        </div>
+        
+        <div class="highlight-card">
+          <div class="icon">📱</div>
+          <h3>Core Interns</h3>
+          <p><strong>High School Students (Grades 10-12)</strong><br/>
+          Content creators who produce weekly Reels, host Lives, and lead peer engagement. ~75 hours commitment, $17/hour stipend.</p>
+        </div>
+        
+        <div class="highlight-card">
+          <div class="icon">🤝</div>
+          <h3>Support Team</h3>
+          <p><strong>Club Stride Staff & Mentors</strong><br/>
+          Professional guidance, training resources, and ongoing support throughout your journey.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="activities-section">
+      <h2 class="section-title">Program Roles & Responsibilities</h2>
+      <p style="text-align: center; margin-bottom: 20px; color: #495057;">
+        Click on each section to explore the different roles and what's expected of each team member
+      </p>
+      
+      <div class="activity-grid">
+        <!-- Section 1: Core Intern Role (High School) -->
+        <div class="activity-card" onclick="toggleSection('activity-core-intern')" aria-expanded="false">
+          <h4>Core Intern Role (High School Students)
+            <span class="time">Essential</span>
+          </h4>
+          <ul>
+            <li>For current high school students (Grades 10-12)</li>
+            <li>~75 hours commitment, $17/hour stipend</li>
+            <li>Create content and lead peer engagement</li>
+          </ul>
+          <div class="expand-icon">+</div>
+
+          <div id="activity-core-intern" class="detailed-content">
+            <div class="definition-box">
+              <h4>📱 Core Intern Overview</h4>
+              <p><strong>Who You Are:</strong> A vibrant high school student ready to be the face of youth health campaigns. You'll create engaging content, lead peer conversations, and represent Club Stride on your campus!</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>✅ Required Attributes & Skills</h4>
+              <ul>
+                <li><strong>Vibrant personality</strong> with enthusiasm for representing youth voice</li>
+                <li><strong>Comfortable on camera</strong> - willing to appear in Reels, Lives, and digital content</li>
+                <li><strong>Interest in storytelling</strong>, social media, public health, or civic topics</li>
+                <li><strong>Willing to participate</strong> in campaign creation and promote healthy messages</li>
+                <li><strong>Able to meet deadlines</strong> and work independently and on a team</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>📋 Weekly Commitments (5-6 hours/week)</h4>
+              <div class="stats-container">
+                <div class="stat-item">
+                  <span class="stat-number">2</span>
+                  Reels/Week
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">1</span>
+                  Live/2 Weeks
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">1</span>
+                  Event/2 Months
+                </div>
+              </div>
+              <p style="margin-top: 1rem;">Regular on-campus presence, team meetings, and content contributions throughout the ~17 week program.</p>
+            </div>
+
+            <div class="feedback-box">
+              <h4>🌟 Preferred Experience (Not Required)</h4>
+              <ul>
+                <li>Familiarity with Instagram, TikTok, or Canva</li>
+                <li>Experience in school media, leadership clubs, or community events</li>
+                <li>Interest in health equity, prevention, and peer advocacy</li>
+                <li>Natural communicator who enjoys engaging with peers</li>
+                <li>Priority for youth with lived experience in the local community</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Lead Intern Role (College) -->
+        <div class="activity-card" onclick="toggleSection('activity-lead-intern')" aria-expanded="false">
+          <h4>Lead Intern Role (College Students)
+            <span class="time">Leadership</span>
+          </h4>
+          <ul>
+            <li>For college students (1st-3rd year preferred)</li>
+            <li>~100 hours commitment, $20/hour stipend</li>
+            <li>Mentor Core Interns and coordinate campaigns</li>
+          </ul>
+          <div class="expand-icon">+</div>
+
+          <div id="activity-lead-intern" class="detailed-content">
+            <div class="definition-box">
+              <h4>🎓 Lead Intern Overview</h4>
+              <p><strong>Who You Are:</strong> A college-level youth ambassador and campaign leader. You'll support Core Interns, model digital storytelling, ensure campaign quality, and drive visibility across schools!</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>✅ Required Skills & Experience</h4>
+              <ul>
+                <li><strong>Demonstrated leadership ability</strong> in campus, community, or class projects</li>
+                <li><strong>Digital platform fluency</strong> with Instagram, Canva, Google Drive</li>
+                <li><strong>Strong communication skills</strong> both verbal and written</li>
+                <li><strong>Camera confidence</strong> with authentic, vibrant personality</li>
+                <li><strong>Social media expertise</strong> in Reels, Lives, Stories, and TikTok trends</li>
+                <li><strong>Facilitation skills</strong> for small groups and peer events</li>
+                <li><strong>Independent work ability</strong> with strong deadline management</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>📋 Key Responsibilities (6-10 hours/week)</h4>
+              <ul>
+                <li><strong>Team Coordination:</strong> Support training and orientation of Core Interns</li>
+                <li><strong>Content Management:</strong> Review content, manage calendars, ensure quality</li>
+                <li><strong>Mentorship:</strong> Provide coaching and support to high school interns</li>
+                <li><strong>Documentation:</strong> Track KPIs, document impact, maintain records</li>
+                <li><strong>Campus Leadership:</strong> Coordinate feedback, lead campus support</li>
+                <li><strong>Model Engagement:</strong> Create your own content and demonstrate best practices</li>
+              </ul>
+            </div>
+
+            <div class="feedback-box">
+              <h4>🌟 Preferred Background (Bonus Points)</h4>
+              <ul>
+                <li>Experience creating or managing social media content</li>
+                <li>Knowledge of public health campaigns</li>
+                <li>Prior work with youth, community organizing, or civic engagement</li>
+                <li>Data tracking skills (Google Sheets or Excel)</li>
+                <li>Coursework in marketing, communications, public health, or youth development</li>
+                <li>Bilingual or multilingual abilities</li>
+                <li>Connection to local communities</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 3: What is Youth Health Advocacy -->
+        <div class="activity-card" onclick="toggleSection('activity-what-is-advocacy')" aria-expanded="false">
+          <h4>What is Youth Health Advocacy? 
+            <span class="time">Mission</span>
+          </h4>
+          <ul>
+            <li>Youth-led health advocacy and content creation</li>
+            <li>STI and substance use prevention through social media</li>
+            <li>Building your personal brand while making impact</li>
+          </ul>
+          <div class="expand-icon">+</div>
+          
+          <div id="activity-what-is-advocacy" class="detailed-content">
+            <div class="definition-box">
+              <h4>🎯 Our Mission</h4>
+              <p><strong>Club Stride's Youth Health Advocacy Program</strong> empowers young people to create engaging social media content that advances primary prevention around STIs and substance use while building leadership skills and professional experience.</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>💡 Why This Matters</h4>
+              <ul>
+                <li>Teens trust content created BY teens more than adult-made materials</li>
+                <li>Your authentic voice can reach peers in ways traditional campaigns can't</li>
+                <li>You're building crucial civic engagement and leadership skills</li>
+                <li>Your health advocacy work helps create stronger, healthier communities</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>🌟 Your Impact in Building Healthier Communities</h4>
+              <p>Through Club Stride's program, you'll create prevention content that resonates with your peers, help reduce stigma around health topics, and empower other students to make informed decisions about their wellbeing. Your work contributes to building stronger, healthier communities for all young people.</p>
+            </div>
+
+            <div class="feedback-box">
+              <h4>🤔 Key Focus Areas</h4>
+              <ul>
+                <li>STI prevention and sexual health awareness</li>
+                <li>Substance use prevention and harm reduction</li>
+                <li>Mental health and stress management</li>
+                <li>Healthy relationships and communication</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 4: Timeline & Expectations -->
+        <div class="activity-card" onclick="toggleSection('activity-timeline')" aria-expanded="false">
+          <h4>Program Timeline & Commitments 
+            <span class="time">Schedule</span>
+          </h4>
+          <ul>
+            <li>Core Interns: ~17 weeks (75 hours)</li>
+            <li>Lead Interns: ~11 months (100 hours)</li>
+            <li>Showcase Event at program end</li>
+          </ul>
+          <div class="expand-icon">+</div>
+          
+          <div id="activity-timeline" class="detailed-content">
+            <div class="definition-box">
+              <h4>📅 Program Timeline by Role</h4>
+              <p><strong>Core Interns (High School):</strong> ~17 weeks aligned with school term. Fall cohort or Spring cohort options available.</p>
+              <p><strong>Lead Interns (College):</strong> ~11 months from August through June, supporting both Fall and Spring Core Intern cohorts.</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>⏰ Time Investment by Role</h4>
+              <ul>
+                <li><strong>Core Interns:</strong> 5-6 hours/week, ~75 total hours</li>
+                <li><strong>Lead Interns:</strong> 6-10 hours/week, ~100 total hours</li>
+                <li><strong>Flexibility:</strong> Work around your school schedule</li>
+                <li><strong>Team Support:</strong> Regular check-ins and mentorship</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>🎊 Final Showcase Event</h4>
+              <p><strong>End of Program Celebration:</strong> All Lead Interns and participating Core Interns come together to celebrate your leadership and showcase your content! Demonstrate the incredible impact you've made as young advocates shaping your community's future through health advocacy and prevention work.</p>
+            </div>
+
+            <div class="feedback-box">
+              <h4>💰 Compensation & Support</h4>
+              <ul>
+                <li><strong>Core Interns:</strong> $17/hour stipend (~$1,275 total)</li>
+                <li><strong>Lead Interns:</strong> $20/hour stipend (~$2,000 total)</li>
+                <li><strong>Mentorship:</strong> Ongoing support from Club Stride staff</li>
+                <li><strong>Training:</strong> Access to media training and public health resources</li>
+                <li><strong>Equipment:</strong> Reliable internet and mobile device/laptop required</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 5: How the Team Works Together -->
+        <div class="activity-card" onclick="toggleSection('activity-team-structure')" aria-expanded="false">
+          <h4>Team Structure & Collaboration 
+            <span class="time">Teamwork</span>
+          </h4>
+          <ul>
+            <li>Lead Interns mentor Core Interns</li>
+            <li>Campus Action Teams collaborate</li>
+            <li>Club Stride staff provide overall support</li>
+          </ul>
+          <div class="expand-icon">+</div>
+
+          <div id="activity-team-structure" class="detailed-content">
+            <div class="definition-box">
+              <h4>🏫 Campus Action Team Structure</h4>
+              <p>Each participating high school hosts a team consisting of:</p>
+              <ul style="margin-top: 0.5rem;">
+                <li>• 1 Lead Intern (College student team coordinator)</li>
+                <li>• 1-2 Core Interns (High school content creators)</li>
+                <li>• Club Stride staff mentor (Professional guidance)</li>
+                <li>• School site liaison (Campus connection)</li>
+              </ul>
+            </div>
+
+            <div class="discussion-box">
+              <h4>🤝 Team Collaboration Model</h4>
+              <ul>
+                <li><strong>Lead Interns Support Core Interns:</strong> Content feedback, creative brainstorming, technical help</li>
+                <li><strong>Core Interns Create Content:</strong> Weekly Reels, Lives, and campus engagement</li>
+                <li><strong>Club Stride Staff Oversee:</strong> Training, resources, and overall program coordination</li>
+                <li><strong>School Liaisons Connect:</strong> Help with logistics, permissions, and campus integration</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>📱 Communication & Support Flow</h4>
+              <ul>
+                <li><strong>Weekly Team Check-ins:</strong> Virtual or in-person meetings to plan content</li>
+                <li><strong>Monthly All-Hands:</strong> Full program gatherings for training and updates</li>
+                <li><strong>Real-time Support:</strong> Text/chat channels for immediate questions</li>
+                <li><strong>Content Review:</strong> Lead Interns preview Core Intern content before posting</li>
+                <li><strong>Crisis Support:</strong> Clear escalation path for any challenges</li>
+              </ul>
+            </div>
+
+            <div class="feedback-box">
+              <h4>✨ Benefits of Team Structure</h4>
+              <ul>
+                <li><strong>Mentorship:</strong> Learn from college students who've been in your shoes</li>
+                <li><strong>Peer Support:</strong> Collaborate with other passionate youth advocates</li>
+                <li><strong>Professional Guidance:</strong> Access to experienced staff and resources</li>
+                <li><strong>Campus Integration:</strong> Official school support for your initiatives</li>
+                <li><strong>Collective Impact:</strong> Amplify your voice through team collaboration</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Guidelines Section -->
+    <section class="activities-section">
+      <h2 class="section-title">Content Guidelines</h2>
+      <p style="text-align: center; margin-bottom: 20px; color: #495057;">
+        Reference these guidelines when planning and creating your content. Click each section for detailed strategies and tips.
+      </p>
+      
+      <div class="activity-grid">
+        <!-- Guideline 1: Creating Content That Connects -->
+        <div class="activity-card" onclick="toggleSection('activity-content-connects')" aria-expanded="false">
+          <h4>Creating Content That Connects 
+            <span class="time">Reference</span>
+          </h4>
+          <ul>
+            <li>Emotional appeal strategies for health content</li>
+            <li>Building social proof and credibility</li>
+            <li>Authentic messaging techniques</li>
+          </ul>
+          <div class="expand-icon">+</div>
+
+          <div id="activity-content-connects" class="detailed-content">
+            <div class="definition-box">
+              <h4>🎯 Core Content Principles</h4>
+              <p><strong>Emotional Appeals:</strong> Connect with viewers through hope, empathy, and shared experiences rather than fear or judgment</p>
+              <p><strong>Social Proof:</strong> Show that peers care about and act on health issues to normalize positive behaviors</p>
+              <p><strong>Authenticity:</strong> Be genuinely yourself while sharing important health information</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>💫 Emotional Appeal Types & Examples</h4>
+              <ul>
+                <li><strong>Hope Appeals:</strong> "Here's how you can feel more confident about asking for help"</li>
+                <li><strong>Empathy Appeals:</strong> "I know how awkward it feels when you don't know what to say"</li>
+                <li><strong>Community Appeals:</strong> "You're not alone in dealing with stress during finals"</li>
+                <li><strong>Empowerment Appeals:</strong> "You have the power to set boundaries"</li>
+                <li><strong>Celebration Appeals:</strong> "Let's normalize taking care of our mental health"</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>🔥 Content Formula That Works</h4>
+              <p><strong>The 3-H Framework for Effective Reels:</strong></p>
+              <ul>
+                <li><strong>Hook (0-3 seconds):</strong> Start with a question, surprising fact, or relatable moment</li>
+                <li><strong>Heart (4-20 seconds):</strong> Share your main message with emotion and authenticity</li>
+                <li><strong>Help (21-30 seconds):</strong> Give viewers something specific they can do or resources to access</li>
+              </ul>
+              <p style="margin-top: 1rem;"><strong>Remember:</strong> Show, don't just tell. Use visuals, demonstrations, or personal stories to make your point memorable.</p>
+            </div>
+
+            <div class="feedback-box">
+              <h4>📱 Quick Reference: Content Best Practices</h4>
+              <ul>
+                <li><strong>Be conversational:</strong> Talk TO your audience, not AT them</li>
+                <li><strong>Use trending sounds:</strong> Leverage popular audio to increase reach</li>
+                <li><strong>Caption everything:</strong> Many watch without sound</li>
+                <li><strong>Post consistently:</strong> Regular posting builds momentum</li>
+                <li><strong>Engage quickly:</strong> Respond to comments within first hour</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+            <div class="feedback-box">
+              <h4>📱 Content Creation Tips</h4>
+              <ul>
+                <li><strong>Hook in 3 seconds:</strong> Start with something that makes people stop scrolling</li>
+                <li><strong>Show, don't just tell:</strong> Use visuals, demonstrations, or examples</li>
+                <li><strong>End with action:</strong> Give viewers something specific they can do</li>
+                <li><strong>Be conversational:</strong> Talk TO your audience, not AT them</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Guideline 2: Instagram Live Best Practices -->
+        <div class="activity-card" onclick="toggleSection('activity-live-mastery')" aria-expanded="false">
+          <h4>Instagram Live Best Practices 
+            <span class="time">Reference</span>
+          </h4>
+          <ul>
+            <li>Live session planning and structure</li>
+            <li>Engagement techniques and Q&A management</li>
+            <li>Handling challenging situations</li>
+          </ul>
+          <div class="expand-icon">+</div>
+
+          <div id="activity-live-mastery" class="detailed-content">
+            <div class="definition-box">
+              <h4>📺 Live Stream Essentials</h4>
+              <p><strong>Preparation:</strong> Have a loose structure but stay flexible for organic conversation</p>
+              <p><strong>Engagement:</strong> Make it interactive with questions, polls, and real-time responses</p>
+              <p><strong>Recovery:</strong> Know how to handle technical issues and difficult moments gracefully</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>💬 Recommended Live Structure (20 minutes)</h4>
+              <ul>
+                <li><strong>Welcome (1-2 mins):</strong> Greet viewers as they join, preview topic</li>
+                <li><strong>Hook (30 seconds):</strong> Share why this topic matters right now</li>
+                <li><strong>Main Content (10-12 mins):</strong> Share 3 key points with interaction</li>
+                <li><strong>Q&A (5-7 mins):</strong> Answer viewer questions and comments</li>
+                <li><strong>Call to Action (1 min):</strong> Clear next steps for viewers</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>🎙️ Engagement Strategies</h4>
+              <p><strong>Keep Viewers Active:</strong></p>
+              <ul>
+                <li>Ask direct questions: "Drop a ❤️ if you've ever felt this way"</li>
+                <li>Use names when responding: "Great question, Sarah!"</li>
+                <li>Create polls: "Type 1 for yes, 2 for no"</li>
+                <li>Share viewer comments on screen and respond</li>
+                <li>Promise value: "Stay till the end for my best tip"</li>
+              </ul>
+            </div>
+
+            <div class="feedback-box">
+              <h4>🛡️ Quick Responses for Common Challenges</h4>
+              <ul>
+                <li><strong>Don't know answer:</strong> "Great question! Let me research that and post about it tomorrow"</li>
+                <li><strong>Inappropriate comment:</strong> Block immediately, continue without acknowledging</li>
+                <li><strong>Technical issues:</strong> "Tech issues happen! Thanks for your patience"</li>
+                <li><strong>Low engagement:</strong> "Even if just one person needs to hear this, it's worth it"</li>
+                <li><strong>Medical question:</strong> "I share general info, but definitely talk to a healthcare provider for personal advice"</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Guideline 3: Peer Engagement Strategies -->
+        <div class="activity-card" onclick="toggleSection('activity-peer-engagement')" aria-expanded="false">
+          <h4>Peer Engagement Strategies 
+            <span class="time">Reference</span>
+          </h4>
+          <ul>
+            <li>Building authentic peer connections</li>
+            <li>Creating safe spaces for discussion</li>
+            <li>Encouraging participation and dialogue</li>
+          </ul>
+          <div class="expand-icon">+</div>
+
+          <div id="activity-peer-engagement" class="detailed-content">
+            <div class="definition-box">
+              <h4>🤝 Connection Principles</h4>
+              <p><strong>Relatability:</strong> Use language, examples, and situations your peers actually experience</p>
+              <p><strong>Vulnerability:</strong> Share appropriate personal experiences to build trust</p>
+              <p><strong>Safety:</strong> Create content that makes people feel comfortable seeking help</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>💭 Content Types That Drive Engagement</h4>
+              <ul>
+                <li><strong>"Anyone else..." posts:</strong> Normalize common experiences</li>
+                <li><strong>Story polls/questions:</strong> Low-barrier ways to participate</li>
+                <li><strong>Myth-busting content:</strong> Address misconceptions directly</li>
+                <li><strong>"What helped me" posts:</strong> Share resources authentically</li>
+                <li><strong>Behind-the-scenes:</strong> Show your learning process</li>
+                <li><strong>Peer spotlights:</strong> Feature other students' stories (with permission)</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>🗣️ Building Trust Through Content</h4>
+              <ul>
+                <li><strong>Be consistent:</strong> Regular posting builds familiarity</li>
+                <li><strong>Admit limitations:</strong> "I'm still learning about this too"</li>
+                <li><strong>Follow up:</strong> Remember and reference previous conversations</li>
+                <li><strong>Share wins AND struggles:</strong> Balance positive with realistic</li>
+                <li><strong>Respond thoughtfully:</strong> Quality over speed in DMs</li>
+                <li><strong>Maintain boundaries:</strong> You're a peer, not a counselor</li>
+              </ul>
+            </div>
+
+            <div class="feedback-box">
+              <h4>🌟 Creating Safe Spaces</h4>
+              <ul>
+                <li><strong>Use inclusive language:</strong> Consider all identities and experiences</li>
+                <li><strong>Offer options:</strong> "If you're comfortable sharing..."</li>
+                <li><strong>Provide resources:</strong> Always include where to get help</li>
+                <li><strong>Model respect:</strong> How you respond sets the tone</li>
+                <li><strong>Protect privacy:</strong> Never share DMs or personal stories without permission</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Guideline 4: Content Planning & Risk Management -->
+        <div class="activity-card" onclick="toggleSection('activity-content-planning')" aria-expanded="false">
+          <h4>Content Planning & Risk Management 
+            <span class="time">Reference</span>
+          </h4>
+          <ul>
+            <li>Weekly planning strategies</li>
+            <li>Managing negative responses</li>
+            <li>Self-care and support systems</li>
+          </ul>
+          <div class="expand-icon">+</div>
+
+          <div id="activity-content-planning" class="detailed-content">
+            <div class="definition-box">
+              <h4>📅 Planning Framework</h4>
+              <p><strong>Content Calendar:</strong> Plan ahead but stay flexible for trending topics</p>
+              <p><strong>Risk Assessment:</strong> Anticipate challenges before posting sensitive content</p>
+              <p><strong>Support Network:</strong> Know when and how to get help from your team</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>⚠️ Common Risks & Responses</h4>
+              <ul>
+                <li><strong>Negative comments:</strong> Have template responses ready</li>
+                <li><strong>Misinformation:</strong> Correct politely with credible sources</li>
+                <li><strong>Personal attacks:</strong> Block, document, report to team</li>
+                <li><strong>Overwhelming DMs:</strong> Set response hours, use quick replies</li>
+                <li><strong>Triggering content:</strong> Always include content warnings</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>📋 Weekly Planning Checklist</h4>
+              <ul>
+                <li><strong>Monday:</strong> Review metrics, plan week's topics</li>
+                <li><strong>Tuesday-Wednesday:</strong> Batch create content</li>
+                <li><strong>Thursday:</strong> Schedule posts, prepare for Live</li>
+                <li><strong>Friday:</strong> Engage with comments, respond to DMs</li>
+                <li><strong>Weekend:</strong> Light engagement, self-care</li>
+              </ul>
+              <p style="margin-top: 1rem;"><strong>Mix it up:</strong> Rotate between educational, personal, interactive, and resource content.</p>
+            </div>
+
+            <div class="feedback-box">
+              <h4>🛡️ Self-Care & Boundaries</h4>
+              <ul>
+                <li><strong>Set hours:</strong> You don't need to be available 24/7</li>
+                <li><strong>Take breaks:</strong> Step away when overwhelmed</li>
+                <li><strong>Share the load:</strong> Tag in your Lead Intern when needed</li>
+                <li><strong>Document issues:</strong> Screenshot concerning interactions</li>
+                <li><strong>Celebrate wins:</strong> Track and share positive impact</li>
+                <li><strong>Remember your why:</strong> Focus on the lives you're changing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Overview Section -->
+    <section class="activities-section">
+      <h2 class="section-title">Program Overview</h2>
+      <p style="text-align: center; margin-bottom: 20px; color: #495057;">
+        Understand the impact you'll make and how to get started with the program.
+      </p>
+      
+      <div class="activity-grid">
+        <!-- Section 1: Impact & Goals -->
+        <div class="activity-card" onclick="toggleSection('activity-impact')" aria-expanded="false">
+          <h4>Impact & Goals 
+            <span class="time">Inspire</span>
+          </h4>
+          <ul>
+            <li>Reach peers with prevention messages</li>
+            <li>Build campus engagement and visibility</li>
+            <li>Develop leadership and advocacy skills</li>
+          </ul>
+          <div class="expand-icon">+</div>
+
+          <div id="activity-impact" class="detailed-content">
+            <div class="definition-box">
+              <h4>🎯 Our Collective Goals</h4>
+              <p>Together, we're working to advance primary prevention around STIs and substance use while empowering youth leadership across schools. Our work builds stronger, healthier communities for all young people.</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>📈 Success Metrics</h4>
+              <div class="stats-container">
+                <div class="stat-item">
+                  <span class="stat-number">📱</span>
+                  Engaging Content
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">🤝</span>
+                  Peer Connections
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">💪</span>
+                  Behavior Change
+                </div>
+              </div>
+            </div>
+
+            <div class="activity-box">
+              <h4>🌟 Your Personal Growth</h4>
+              <ul>
+                <li><strong>Leadership Skills:</strong> Learn to guide peers and advocate for important causes</li>
+                <li><strong>Communication:</strong> Develop confident public speaking and digital storytelling abilities</li>
+                <li><strong>Professional Experience:</strong> Build a portfolio of advocacy work for college and career applications</li>
+                <li><strong>Community Impact:</strong> See tangible results from your prevention and awareness efforts</li>
+              </ul>
+            </div>
+
+            <div class="feedback-box">
+              <h4>🚀 Beyond Club Stride - Your Leadership Future</h4>
+              <ul>
+                <li>College application and scholarship opportunities highlighting your advocacy work</li>
+                <li>Professional references and networking connections in civic and health leadership</li>
+                <li>Transferable skills for future leadership roles in your community</li>
+                <li>Experience in public health, media, and community organizing</li>
+                <li>A portfolio of impactful advocacy work that demonstrates your commitment to change</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Getting Started -->
+        <div class="activity-card" onclick="toggleSection('activity-getting-started')" aria-expanded="false">
+          <h4>Getting Started 
+            <span class="time">Action</span>
+          </h4>
+          <ul>
+            <li>Complete onboarding requirements</li>
+            <li>Set up digital accounts and tools</li>
+            <li>Plan your first content ideas</li>
+          </ul>
+          <div class="expand-icon">+</div>
+
+          <div id="activity-getting-started" class="detailed-content">
+            <div class="definition-box">
+              <h4>✅ Onboarding Checklist</h4>
+              <p>Here's everything you need to complete before diving into content creation:</p>
+            </div>
+
+            <div class="discussion-box">
+              <h4>📋 Required Steps</h4>
+              <ul>
+                <li>✅ Complete Intern Foundational Training Series - <a href="https://club-stride-training.vercel.app/" style="color: var(--club-stride-blue); text-decoration: underline;">Access Training Here</a></li>
+                <li>✅ Attend orientation sessions (digital and/or in-person)</li>
+                <li>✅ Review program materials and guidelines</li>
+                <li>✅ Sign necessary agreements and paperwork</li>
+                <li>✅ Set up Instagram access and Canva account</li>
+              </ul>
+            </div>
+
+            <div class="activity-box">
+              <h4>💡 Your First Week Goals</h4>
+              <ul>
+                <li><strong>Content Brainstorm:</strong> Come up with 5 potential Reel ideas about health topics</li>
+                <li><strong>Campus Mapping:</strong> Identify the best locations and times for content creation</li>
+                <li><strong>Peer Outreach:</strong> Start conversations with friends about the program</li>
+                <li><strong>Tool Familiarity:</strong> Practice using Instagram Reels and Canva for content creation</li>
+              </ul>
+            </div>
+
+            <div class="feedback-box">
+              <h4>🎬 Ready to Create?</h4>
+              <ul>
+                <li>What health topic are you most excited to talk about with peers?</li>
+                <li>What's your unique perspective or story that could help other students?</li>
+                <li>How do you want to make a positive impact in your school community?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Steps Section -->
+    <section class="activities-section">
+      <h2 class="section-title">Your Next Steps 🚀</h2>
+      <p style="text-align: center; margin-bottom: 20px; color: #495057;">
+        Ready to start your journey? Here's what happens next:
+      </p>
+      <div class="activity-grid">
+        <div class="activity-card" style="cursor:auto; border-left: 4px solid var(--club-stride-gold);">
+          <h4>Complete Your Training <span class="time">Required</span></h4>
+          <ul>
+            <li>Access the Intern Foundational Training Series</li>
+            <li><a href="[TRAINING_LINK_PLACEHOLDER]" style="color: var(--club-stride-blue); text-decoration: underline;">Click here to start your training</a></li>
+            <li>Earn your certification to begin creating content</li>
+          </ul>
+        </div>
+        
+        <div class="activity-card" style="cursor:auto; border-left: 4px solid var(--secondary-color);">
+          <h4>Set Up Your Tools <span class="time">This Week</span></h4>
+          <ul>
+            <li>Complete paperwork and agreements</li>
+            <li>Set up Instagram and Canva accounts</li>
+            <li>Meet with your Lead Intern mentor</li>
+          </ul>
+        </div>
+        
+        <div class="activity-card" style="cursor:auto; border-left: 4px solid var(--accent-color);">
+          <h4>Launch Your Impact <span class="time">Week 2</span></h4>
+          <ul>
+            <li>Plan and film your first Instagram Reel</li>
+            <li>Get feedback from your team</li>
+            <li>Build momentum at school</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div style="margin-bottom: 1.5rem;">
+        <h3 style="color: var(--club-stride-gold); margin-bottom: 0.8rem;">🌟 Welcome to the Club Stride Family! 🌟</h3>
+        <p style="font-size: 1.1rem; line-height: 1.6;">You're about to make a real difference in your community through the power of your voice and creativity.</p>
+      </div>
+      
+      <div style="text-align: center; margin-bottom: 1rem;">
+        <p style="font-size: 1rem; margin-bottom: 0.5rem;"><strong>Questions? Contact:</strong></p>
+        <p style="font-size: 1.1rem; color: var(--club-stride-gold);">Follow us @clubstride</p>
+      </div>
+      
+      <p style="margin-top: 1.5rem; opacity: 0.7; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 1rem;">© 2025 Club Stride Youth Health Advocacy Program</p>
+    </footer>
+  </div>
+
+  <script>
+    function toggleSection(sectionId) {
+      const contentElement = document.getElementById(sectionId);
+      if (!contentElement) return;
+      contentElement.classList.toggle('active');
+      
+      const parentCard = contentElement.closest('.activity-card');
+      if (parentCard) {
+        const isActive = contentElement.classList.contains('active');
+        parentCard.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+        
+        const expandIcon = parentCard.querySelector('.expand-icon');
+        if (expandIcon) {
+          expandIcon.textContent = isActive ? '-' : '+';
+        }
+      }
+    }
+
+    // Optional: Add some interactivity for the stats
+    document.addEventListener('DOMContentLoaded', function() {
+      const statNumbers = document.querySelectorAll('.stat-number');
+      statNumbers.forEach(stat => {
+        stat.addEventListener('mouseenter', function() {
+          this.style.transform = 'scale(1.1)';
+          this.style.transition = 'transform 0.3s ease';
+        });
+        stat.addEventListener('mouseleave', function() {
+          this.style.transform = 'scale(1)';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
